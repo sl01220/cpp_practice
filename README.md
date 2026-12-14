@@ -7,7 +7,7 @@ Practice repository for learning modern symmetric cryptography in C++20: stream 
 ## 💻 Week 2: Mini-AES & Substitution-Permutation Networks (SPN)
 
 * **[`mini_aes_spn.cpp`](mini_aes_spn.cpp)** *(Student Playground)*:
-  * **Author**: **zedward856-spec**
+  * **Author**: **sl01220**
   * **Description**: Hands-on 16-bit single-round SPN / Mini-AES playground (`AddRoundKey` $\rightarrow$ 4-bit `S-Box` $\rightarrow$ `ShiftRow` nibble permutation) with symmetric decryption.
 * **[`04_spn_cipher.cpp`](04_spn_cipher.cpp)**:
   * Full 4-round, 16-bit **Substitution-Permutation Network (SPN)** block cipher (Heys' architecture) demonstrating **Confusion** (4-bit non-linear S-Box), **Diffusion** (16-bit wire-transpose P-Box), why the final round omits the P-Box, full decryption, and 1-bit avalanche testing.
@@ -21,7 +21,7 @@ Practice repository for learning modern symmetric cryptography in C++20: stream 
 ## 💻 Week 1: Stream Permutations & ChaCha20 (ARX)
 
 * **[`chacha20.cpp`](chacha20.cpp)** *(Student Implementation)*:
-  * **Author**: **zedward856-spec**
+  * **Author**: **sl01220**
   * **Description**: Custom 4-letter stream encryption & decryption engine encrypting `"Lucy"` (`0x4C756379`) using a 32-bit secret key (`"Keys"`, `0x4B657973`) via bitwise XOR (`^=`).
 * **[`01_quarter_round.cpp`](01_quarter_round.cpp)**: ChaCha20 Quarter-Round engine verified against RFC 7539 / RFC 8439 official test vectors.
 * **[`02_avalanche_test.cpp`](02_avalanche_test.cpp)**: Avalanche effect & bit diffusion measurement (Hamming distance across 128-bit state).
